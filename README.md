@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Mayuresh 👋
 
-<!--
-**Mayuresh-Kb/Mayuresh-Kb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year BTech Computer Engineering student at MMCOE, Pune. I'm working toward a career in AI research, with a focus on deep learning and model interpretability.
 
-Here are some ideas to get you started:
+## What I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **LLM from scratch** ([CS336](https://cs336.stanford.edu/) Assignment 1): tokenizer, transformer, and training loop. → [`assignment1-basics`](https://github.com/Mayuresh-Kb/assignment1-basics)
+- **Vision architectures from scratch:** AlexNet, ResNet, ViT, and batch normalization, implemented in PyTorch. → [`paper-implementations`](https://github.com/Mayuresh-Kb/paper-implementations)
+- **Backpropagation from scratch:** loop-based and vectorized implementations. → [`neural-network-from-scratch`](https://github.com/Mayuresh-Kb/neural-network-from-scratch)
+
+## Research
+
+- **Cervical cancer classification with CNN architectures** (paper in progress): `Studying which CNN architecture works well at classifying cervical cell cytology` → [`Cervical-Cancer-Classifcation`](https://github.com/Mayuresh-Kb/Cervical-Cancer-Classifcation)
+
+## Currently working on
+
+- Working through *Understanding Deep Learning* (Simon Prince): all exercises and notebooks
+- Ablation experiments on my from-scratch transformer (heads, depth, positional encoding)
+- Next: mechanistic interpretability (induction heads) using TransformerLens
+
+## Tech
+
+Python · PyTorch · NumPy · React · JavaScript · Git
+
+## Beyond ML
+
+I've also built web apps in React (see the repos below the pinned ones). They're mostly practice projects, so my main work is the ML repos above.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mayuresh-kasabe/) · [Email](mailto:mayureshkasabe51@gmail.com)
