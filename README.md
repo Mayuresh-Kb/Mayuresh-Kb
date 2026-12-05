@@ -22,10 +22,6 @@ Second-year BTech Computer Engineering student. I'm working toward a career in A
 
 Python · PyTorch · NumPy · React · JavaScript · Git
 
-## Beyond ML
-
-I've also built web apps in React (see the repos below the pinned ones). They're mostly practice projects, so my main work is the ML repos above.
-
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/mayuresh-kasabe/) · [Email](mailto:mayureshkasabe51@gmail.com)
