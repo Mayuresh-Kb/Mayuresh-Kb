@@ -1,6 +1,6 @@
 # Hi, I'm Mayuresh 👋
 
-Second-year BTech Computer Engineering student at MMCOE, Pune. I'm working toward a career in AI research, with a focus on deep learning and model interpretability.
+Second-year BTech Computer Engineering student. I'm working toward a career in AI research, with a focus on deep learning and model interpretability.
 
 ## What I've built
 
