@@ -15,7 +15,7 @@ Second-year BTech Computer Engineering student. I'm working toward a career in A
 ## Currently working on
 
 - Working through *Understanding Deep Learning* (Simon Prince): all exercises and notebooks
-- **Controlling output of an LLM using inference-time internal interventions:** → [`CLaS-SemEval-2027`](https://github.com/Mayuresh-Kb/CLaS-SemEval-2027)
+- **Controlling output of an LLM using inference-time internal interventions:** [`CLaS-SemEval-2027`](https://github.com/Mayuresh-Kb/CLaS-SemEval-2027)
 
 ## Tech
 
