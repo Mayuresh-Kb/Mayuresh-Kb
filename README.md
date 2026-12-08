@@ -15,8 +15,7 @@ Second-year BTech Computer Engineering student. I'm working toward a career in A
 ## Currently working on
 
 - Working through *Understanding Deep Learning* (Simon Prince): all exercises and notebooks
-- Ablation experiments on my from-scratch transformer (heads, depth, positional encoding)
-- Next: mechanistic interpretability (induction heads) using TransformerLens
+- **Controlling output of an LLM using inference-time internal interventions:** → [`CLaS-SemEval-2027`](https://github.com/Mayuresh-Kb/CLaS-SemEval-2027)
 
 ## Tech
 
